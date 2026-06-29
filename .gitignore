@@ -1,0 +1,39 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# Compiled binaries
+*.o
+*.a
+*.so
+*.dylib
+lob_demo
+lob_tests
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+install_manifest.txt
+CTestTestfile.cmake
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Generated data (keep the generator, not the data)
+data/ticks.csv
+
+# Sanitizer output
+*.asan
+*.ubsan
+
+# Valgrind
+*.valgrind
+cachegrind.out.*
+callgrind.out.*
